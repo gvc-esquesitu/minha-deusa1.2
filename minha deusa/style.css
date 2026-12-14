@@ -1,0 +1,142 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #171116;
+    color: #eadfd5;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.inicio {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: radial-gradient(ellipse, #39252e, #171116 75%);
+    padding: 25px;
+}
+
+.estrela {
+    color: #d2a9a4;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.inicio p, .etiqueta {
+    color: #c19d99;
+    letter-spacing: 4px;
+    font-size: 10px;
+    text-align: center;
+}
+
+h1 {
+    font: 400 clamp(55px, 10vw, 100px) 'Playfair Display', serif;
+    margin: 20px 0;
+}
+
+h1 em, h2 em {
+    color: #d2a9a4;
+}
+
+.subtitulo {
+    color: #b7a5a0;
+    font-size: 13px;
+    margin-bottom: 40px;
+}
+
+button {
+    border: 1px solid #bda9a1;
+    background: transparent;
+    color: #eadfd5;
+    padding: 15px 25px;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #eadfd5;
+    color: #171116;
+}
+
+.foto, .musica, .carta {
+    max-width: 750px;
+    margin: auto;
+    padding: 110px 25px;
+    text-align: center;
+}
+
+.foto img {
+    display: block;
+    width: 100%;
+    max-height: 750px;
+    object-fit: cover;
+    margin: 35px auto 15px;
+    border: 1px solid #59474d;
+    padding: 8px;
+}
+
+.legenda {
+    font: italic 18px 'Playfair Display', serif;
+    color: #c19d99;
+}
+
+.musica {
+    border-top: 1px solid #44343c;
+    border-bottom: 1px solid #44343c;
+}
+
+h2 {
+    font: 400 35px 'Playfair Display', serif;
+    margin: 35px 0;
+}
+
+#play {
+    min-width: 170px;
+}
+
+.carta {
+    padding-bottom: 70px;
+}
+
+.carta > p:not(.etiqueta) {
+    font: 18px/2 'Playfair Display', serif;
+    text-align: left;
+    color: #e8dcd3;
+    margin: 30px 0;
+}
+
+.final {
+    font: 25px/1.7 'Playfair Display', serif;
+    margin-top: 70px;
+}
+
+.final em {
+    color: #d2a9a4;
+}
+
+@media(max-width: 600px) {
+    .foto, .musica, .carta {
+        padding: 80px 20px;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+
+    .carta > p:not(.etiqueta) {
+        font-size: 16px;
+    }
+}
